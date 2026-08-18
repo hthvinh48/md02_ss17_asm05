@@ -19,8 +19,8 @@ public class BankTransferService {
             try {
                 connection.setAutoCommit(false);
 
-                int rowsAffectedWithdraw = 0;
-                int rowsAffectedDeposit = 0;
+                int rowsAffectedWithdraw;
+                int rowsAffectedDeposit;
 
                 String senderAccountSQL = "SELECT 1 FROM bank_accounts WHERE account_number = ?";
                 String receiverAccountSQL = "SELECT 1 FROM bank_accounts WHERE account_number = ?";
